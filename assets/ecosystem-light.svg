@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">The NERO ecosystem â€” a conceptual map</title>
+<desc id="desc">NeroNet: connectivity in development. NeroFS: storage foundations. NeroOS: long-term platform vision. All connecting lines describe future integrations.</desc>
+<defs><linearGradient id="accent"><stop stop-color="#086f62"/><stop offset="1" stop-color="#8e4d14"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b2c5c7" stroke-width="0.5" opacity="0.28"/></pattern></defs>
+<rect width="1200" height="100%" rx="18" fill="#f2f5f2"/>
+<rect width="1200" height="100%" rx="18" fill="url(#grid)"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif"><text x="36" y="43" font-size="16" letter-spacing="3" fill="#465f6a">NERO / DIFFERENT PROJECTS. ONE VISION.</text><path d="M364 167H436M764 167H836" stroke="#b2c5c7" stroke-width="2" stroke-dasharray="5 7"/><rect x="36" y="76" width="328" height="186" rx="12" fill="#ffffff" stroke="#b2c5c7"/>
+<path d="M60 100H98" stroke="#086f62" stroke-width="3"/>
+<text x="316" y="108" font-size="17" fill="#465f6a">01</text>
+<text x="60" y="150" font-size="35" font-weight="700" fill="#132c38">NeroNet</text>
+<text x="60" y="180" font-size="15" letter-spacing="2" fill="#086f62">CONNECT</text>
+<text x="60" y="212" font-size="17" fill="#465f6a">Mesh VPN + web console</text>
+<text x="60" y="239" font-size="13" font-weight="600" letter-spacing="1" fill="#132c38">IN DEVELOPMENT</text><rect x="436" y="76" width="328" height="186" rx="12" fill="#ffffff" stroke="#b2c5c7"/>
+<path d="M460 100H498" stroke="#086f62" stroke-width="3"/>
+<text x="716" y="108" font-size="17" fill="#465f6a">02</text>
+<text x="460" y="150" font-size="35" font-weight="700" fill="#132c38">NeroFS</text>
+<text x="460" y="180" font-size="15" letter-spacing="2" fill="#086f62">STORE</text>
+<text x="460" y="212" font-size="17" fill="#465f6a">Rust storage foundations</text>
+<text x="460" y="239" font-size="13" font-weight="600" letter-spacing="1" fill="#132c38">NO FILE SERVICE YET</text><rect x="836" y="76" width="328" height="186" rx="12" fill="#ffffff" stroke="#b2c5c7"/>
+<path d="M860 100H898" stroke="#8e4d14" stroke-width="3"/>
+<text x="1116" y="108" font-size="17" fill="#465f6a">03</text>
+<text x="860" y="150" font-size="35" font-weight="700" fill="#132c38">NeroOS</text>
+<text x="860" y="180" font-size="15" letter-spacing="2" fill="#8e4d14">UNIFY</text>
+<text x="860" y="212" font-size="17" fill="#465f6a">A long-term platform dream</text>
+<text x="860" y="239" font-size="13" font-weight="600" letter-spacing="1" fill="#132c38">VISION / RESEARCH</text><text x="36" y="302" font-size="17" fill="#465f6a">Dashed links = future integrations to design and verify. Components remain independent.</text></g></svg>
