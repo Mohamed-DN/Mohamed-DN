@@ -1,55 +1,67 @@
-# Hi, I'm Mohamed
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohamed-DN/Mohamed-DN/main/assets/identity-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mohamed-DN/Mohamed-DN/main/assets/identity-light.svg">
+  <img alt="Mohamed â€” databases, systems and infrastructure. Operate, explore, build." src="https://raw.githubusercontent.com/Mohamed-DN/Mohamed-DN/main/assets/identity-light.svg" width="100%">
+</picture>
 
-**Oracle & PostgreSQL DBA · Infrastructure Engineer**
+# Building my dream, one system at a time.
 
-I work with databases, cloud infrastructure and automation. My starting point is always practical: understand a failure, protect the data, make recovery repeatable, and document what the next operator needs to know.
+**Oracle & PostgreSQL DBA Â· Infrastructure enthusiast Â· University student**
 
-My personal projects take that work further—from Oracle labs and PostgreSQL diagnostics to private networking, storage systems and the long-term idea of an operating platform of my own.
+I'm Mohamed. Databases are where my professional journey began; curiosity keeps taking me further. I work with Oracle and PostgreSQL, database operations, cloud migrations across AWS and Oracle Cloud Infrastructure, and automation. I care about understanding failures, protecting data and making recovery repeatable.
 
-## The NERO ecosystem
+Alongside work, I study computer science, with interests in cybersecurity and artificial intelligence. My homelab is where I connect that learning to real systems: networking, virtualization, identity, observability and the small operational details that make a service usable.
 
-**NeroNet** explores how devices connect through a private, self-hosted network.  
-**NeroFS** is the storage layer I am building toward, with Rust foundations already in place.  
-**NeroOS** is my long-term dream: a modular Linux-based platform bringing infrastructure roles together.  
-These are projects at different stages, with **future integrations to design and verify**.
+My personal projects grow from those questions. How do devices connect privately? How should storage behave when something fails? Could these pieces eventually become an infrastructure platform of my own?
 
-| Project | Focus | Where it stands |
+**[Database work](#the-foundations) Â· [Homelab & experiments](#where-curiosity-becomes-practice) Â· [The NERO vision](#different-projects-one-vision)**
+
+## Different projects. One vision.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohamed-DN/Mohamed-DN/main/assets/ecosystem-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mohamed-DN/Mohamed-DN/main/assets/ecosystem-light.svg">
+  <img alt="NERO concept map: NeroNet explores private connectivity; NeroFS builds storage foundations; NeroOS is a long-term platform vision. Dashed connections are future integrations, not delivered features." src="https://raw.githubusercontent.com/Mohamed-DN/Mohamed-DN/main/assets/ecosystem-light.svg" width="100%">
+</picture>
+
+| Project | The question I'm exploring | Current state |
 | --- | --- | --- |
-| [NeroNet](https://github.com/Mohamed-DN/neronet-proxy) | Overlay mesh VPN, Go nodes, a Node.js control plane and React management console | Under active development; not production-ready or externally security-audited. The repository retains its original `neronet-proxy` name. |
-| [NeroFS](https://github.com/Mohamed-DN/NeroFs) | A planned private, multiprotocol storage server in Rust | Phase 1 foundations: core types, journal and metadata engine. No working file service or protocol implementation yet; see the [status ledger](https://github.com/Mohamed-DN/NeroFs/blob/main/docs/PROJECT_STATUS.md). |
-| [NeroOS](https://github.com/Mohamed-DN/NeroOS) | Declarative infrastructure, modular node roles and a possible home for NeroNet and NeroFS | **Vision only.** A provisional home for scope, architecture questions and research. No OS, installer or runtime is implemented. |
+| **[NeroNet](https://github.com/Mohamed-DN/neronet-proxy)** | How can devices connect through a private, self-hosted network? | Overlay mesh VPN with Go nodes, a Node.js control plane and a React console. **In development; not production-ready or externally security-audited.** |
+| **[NeroFS](https://github.com/Mohamed-DN/NeroFs)** | How can one storage core serve different devices with clear permissions and durability? | Rust core, journal and metadata foundations. **No working file service or protocol implementation yet.** [Status ledger](https://github.com/Mohamed-DN/NeroFs/blob/main/docs/PROJECT_STATUS.md). |
+| **[NeroOS](https://github.com/Mohamed-DN/NeroOS)** | Could modular, declarative infrastructure bring these ideas together? | **A long-term dream and research vision.** No operating system, installer or runtime exists yet. |
 
-The direction is **your hardware, your data, your infrastructure**. Each component should remain useful independently; an ecosystem diagram is a design intention, not proof of integration.
+**Your hardware. Your data. Your infrastructure.** That is the direction. Each component should remain useful independently; the connections above describe an intention to design and verify.
 
-## The database foundations
+## The foundations
 
-Database operations are the foundation of this work: availability, diagnostics, backup, recovery and controlled change.
+Availability, diagnostics, backup, recovery and controlled change are the foundation I bring from database work.
 
-| Repository | What you will find |
+| Project | What to explore |
 | --- | --- |
-| [Oracle DBA Lab](https://github.com/Mohamed-DN/dba_oracle_lab) | My Oracle RAC and Data Guard lab, operational runbooks, recovery scenarios and Ansible automation. Lab evidence applies to the documented environment. |
-| [PG-DN scripts](https://github.com/Mohamed-DN/PG-DN_scripts) | Curated PostgreSQL diagnostics and procedures, a guarded runner and a separate upstream reference collection. Check each query's version and privileges. |
-| [Oracle Data Pump Pipeline](https://github.com/Mohamed-DN/repjenk) | A Jenkins and Groovy project for repeatable Oracle export, import and refresh workflows. Under development; operational validation remains environment-specific. |
-| [DB-AI](https://github.com/Mohamed-DN/DB-AI) | Database inventory and AI-assisted DBA workflows, with collectors, orchestration, MongoDB and a dashboard. An engineering project in development, not an autonomous production DBA. |
+| **[Oracle DBA Lab](https://github.com/Mohamed-DN/dba_oracle_lab)** | RAC, Data Guard, RMAN recovery scenarios, operational runbooks and Ansible automation. Results apply to the documented lab. |
+| **[PG-DN scripts](https://github.com/Mohamed-DN/PG-DN_scripts)** | Curated PostgreSQL diagnostics and procedures, with version and privilege guidance, a guarded runner and separate upstream references. |
+| **[Oracle Data Pump Pipeline](https://github.com/Mohamed-DN/repjenk)** | Jenkins and Groovy workflows for Oracle export, import and refresh on OCI. A personal automation project in development. |
+| **[DB-AI](https://github.com/Mohamed-DN/DB-AI)** | Database inventory and AI-assisted DBA workflows: collectors, orchestration, MongoDB and a dashboard. In development; autonomous production operation is a goal, not an established capability. |
 
-## From the lab to the wider system
+## Where curiosity becomes practice
 
-| Repository | Focus and context |
-| --- | --- |
-| [Sovereign Homelab](https://github.com/Mohamed-DN/Sovereign-Homelab) | Runbooks and automation for my personal Proxmox environment: private access, identity, observability and recovery. A documented personal deployment with open operational gates. |
-| [Sovereign Guacamole RDP](https://github.com/Mohamed-DN/sovereign-guacamole-rdp) | Apache Guacamole deployment and Windows RDP configuration for a homelab. Deployment scripts and guides require review for the target host. |
-| [M-DNVault](https://github.com/Mohamed-DN/Password-manager) | Database asset and credential-management project, **co-developed with a colleague**. My contribution includes architecture and product direction; development credit is shared. |
-| [SkillForge](https://github.com/Mohamed-DN/skillforge) | A learning project exploring data-intensive architecture and AI-assisted career learning. Architecture, schemas, infrastructure scaffolding and service skeletons; the platform is not implemented end to end. |
+**[Sovereign Homelab](https://github.com/Mohamed-DN/Sovereign-Homelab)** is the bridge between my day job and my personal engineering projects: a Proxmox environment documented through runbooks for private access, identity, observability and recovery. It records a specific personal environment, with its own limits and open operational work.
 
-### References I learn from
+**[M-DNVault](https://github.com/Mohamed-DN/Password-manager)** explores database asset and credential management using TypeScript/Hono, React and PostgreSQL. It is **co-developed with a colleague**; my contribution includes architecture and product direction, and development credit is shared.
 
-[DBAdmin](https://github.com/Mohamed-DN/DBAdmin) is a fork of [icyb3r-code/DBAdmin](https://github.com/icyb3r-code/DBAdmin). It is reference material with upstream authorship, separate from my original projects.
+<details>
+<summary><strong>More experiments and learning paths</strong></summary>
 
-## How I approach engineering
+- **[Sovereign Guacamole RDP](https://github.com/Mohamed-DN/sovereign-guacamole-rdp)** â€” deployment automation and guides for browser-based Windows RDP access in a homelab; target-host assumptions need review.
+- **[SkillForge](https://github.com/Mohamed-DN/skillforge)** â€” a learning project about data-intensive architecture and AI-assisted career learning. Schemas, infrastructure scaffolding and service skeletons exist; the platform is not implemented end to end.
+- **[DBAdmin](https://github.com/Mohamed-DN/DBAdmin)** â€” reference material I learn from, forked from **[icyb3r-code/DBAdmin](https://github.com/icyb3r-code/DBAdmin)**. Upstream authorship remains with its original contributors.
 
-- Start with a concrete operational problem and make the result inspectable.
-- Treat recovery, permissions and failure behavior as part of the design.
-- Keep implemented behavior, experiments and future goals clearly separated.
-- Preserve upstream attribution and acknowledge shared work.
+</details>
 
-If you are exploring my work, start with the **Oracle and PostgreSQL repositories** for my DBA foundations, **Sovereign Homelab** for infrastructure operations, and **NeroNet → NeroFS → NeroOS** for the direction I want to grow.
+## How I build
+
+Start with a concrete problem. Make the result inspectable. Treat permissions, failure behavior and recovery as part of the design. Keep working code, experiments and future ambitions clearly separated, and acknowledge the people and upstream projects behind the work.
+
+If you're exploring my work, start with **Oracle and PostgreSQL** for my DBA foundations, **Sovereign Homelab** for infrastructure operations, and **NeroNet â†’ NeroFS â†’ NeroOS** for the direction I want to grow.
+
+*One dream. Many projects. A lifetime of learning.*
