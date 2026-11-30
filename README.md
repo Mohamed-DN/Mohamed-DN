@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohamed-DN/Mohamed-DN/main/assets/identity-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mohamed-DN/Mohamed-DN/main/assets/identity-light.svg">
-  <img alt="Mohamed â€” databases, systems and infrastructure. Operate, explore, build." src="https://raw.githubusercontent.com/Mohamed-DN/Mohamed-DN/main/assets/identity-light.svg" width="100%">
+  <img alt="Mohamed — databases, systems and infrastructure. Operate, explore, build." src="https://raw.githubusercontent.com/Mohamed-DN/Mohamed-DN/main/assets/identity-light.svg" width="100%">
 </picture>
 
 # Building my dream, one system at a time.
 
-**Oracle & PostgreSQL DBA Â· Infrastructure enthusiast Â· University student**
+**Oracle & PostgreSQL DBA · Infrastructure enthusiast · University student**
 
 I'm Mohamed. Databases are where my professional journey began; curiosity keeps taking me further. I work with Oracle and PostgreSQL, database operations, cloud migrations across AWS and Oracle Cloud Infrastructure, and automation. I care about understanding failures, protecting data and making recovery repeatable.
 
@@ -14,7 +14,7 @@ Alongside work, I study computer science, with interests in cybersecurity and ar
 
 My personal projects grow from those questions. How do devices connect privately? How should storage behave when something fails? Could these pieces eventually become an infrastructure platform of my own?
 
-**[Database work](#the-foundations) Â· [Homelab & experiments](#where-curiosity-becomes-practice) Â· [The NERO vision](#different-projects-one-vision)**
+**[Database work](#the-foundations) · [Homelab & experiments](#where-curiosity-becomes-practice) · [The NERO vision](#different-projects-one-vision)**
 
 ## Different projects. One vision.
 
@@ -52,9 +52,9 @@ Availability, diagnostics, backup, recovery and controlled change are the founda
 <details>
 <summary><strong>More experiments and learning paths</strong></summary>
 
-- **[Sovereign Guacamole RDP](https://github.com/Mohamed-DN/sovereign-guacamole-rdp)** â€” deployment automation and guides for browser-based Windows RDP access in a homelab; target-host assumptions need review.
-- **[SkillForge](https://github.com/Mohamed-DN/skillforge)** â€” a learning project about data-intensive architecture and AI-assisted career learning. Schemas, infrastructure scaffolding and service skeletons exist; the platform is not implemented end to end.
-- **[DBAdmin](https://github.com/Mohamed-DN/DBAdmin)** â€” reference material I learn from, forked from **[icyb3r-code/DBAdmin](https://github.com/icyb3r-code/DBAdmin)**. Upstream authorship remains with its original contributors.
+- **[Sovereign Guacamole RDP](https://github.com/Mohamed-DN/sovereign-guacamole-rdp)** — deployment automation and guides for browser-based Windows RDP access in a homelab; target-host assumptions need review.
+- **[SkillForge](https://github.com/Mohamed-DN/skillforge)** — a learning project about data-intensive architecture and AI-assisted career learning. Schemas, infrastructure scaffolding and service skeletons exist; the platform is not implemented end to end.
+- **[DBAdmin](https://github.com/Mohamed-DN/DBAdmin)** — reference material I learn from, forked from **[icyb3r-code/DBAdmin](https://github.com/icyb3r-code/DBAdmin)**. Upstream authorship remains with its original contributors.
 
 </details>
 
@@ -62,6 +62,6 @@ Availability, diagnostics, backup, recovery and controlled change are the founda
 
 Start with a concrete problem. Make the result inspectable. Treat permissions, failure behavior and recovery as part of the design. Keep working code, experiments and future ambitions clearly separated, and acknowledge the people and upstream projects behind the work.
 
-If you're exploring my work, start with **Oracle and PostgreSQL** for my DBA foundations, **Sovereign Homelab** for infrastructure operations, and **NeroNet â†’ NeroFS â†’ NeroOS** for the direction I want to grow.
+If you're exploring my work, start with **Oracle and PostgreSQL** for my DBA foundations, **Sovereign Homelab** for infrastructure operations, and **NeroNet → NeroFS → NeroOS** for the direction I want to grow.
 
 *One dream. Many projects. A lifetime of learning.*
