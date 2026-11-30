@@ -6,7 +6,7 @@
 
 # Building my dream, one system at a time.
 
-**Oracle & PostgreSQL DBA · Infrastructure enthusiast · University student**
+**Oracle & PostgreSQL DBA · Infrastructure enthusiast**
 
 I'm Mohamed. Databases are where my professional journey began; curiosity keeps taking me further. I work with Oracle and PostgreSQL, database operations, cloud migrations across AWS and Oracle Cloud Infrastructure, and automation. I care about understanding failures, protecting data and making recovery repeatable.
 
