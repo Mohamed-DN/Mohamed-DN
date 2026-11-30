@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+<title id="title">Mohamed â€” databases, systems and infrastructure</title>
+<desc id="desc">Three connected paths: operate, explore and build. An abstract system diagram accompanies Mohamedâ€™s name.</desc>
+<defs><linearGradient id="accent"><stop stop-color="#72e1ce"/><stop offset="1" stop-color="#f4c18b"/></linearGradient><pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#38505f" stroke-width="0.5" opacity="0.28"/></pattern></defs>
+<rect width="1200" height="100%" rx="18" fill="#0b1520"/>
+<rect width="1200" height="100%" rx="18" fill="url(#grid)"/>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<path d="M44 38H148" stroke="url(#accent)" stroke-width="4"/>
+<text x="44" y="80" font-size="16" letter-spacing="3" fill="#b6c8cf">A WORK IN PROGRESS. A DIRECTION OF MY OWN.</text>
+<text x="40" y="160" font-size="72" font-weight="700" letter-spacing="-2" fill="#eef6f7">Mohamed</text>
+<text x="44" y="204" font-size="18" letter-spacing="2" fill="#b6c8cf">DATABASES / SYSTEMS / INFRASTRUCTURE</text>
+<text x="44" y="246" font-size="15" fill="#b6c8cf">Rooted in operations. Driven by curiosity.</text>
+<path d="M770 76H852L924 140H1135M770 140H1135M770 204H852L924 140" fill="none" stroke="#38505f" stroke-width="2"/>
+<path d="M924 140H1135" fill="none" stroke="url(#accent)" stroke-width="3"/>
+<g fill="#0b1520" stroke="#72e1ce" stroke-width="2"><circle cx="770" cy="76" r="7"/><circle cx="770" cy="140" r="7"/><circle cx="770" cy="204" r="7"/></g>
+<circle cx="924" cy="140" r="16" fill="#0b1520" stroke="#f4c18b" stroke-width="2"/>
+<circle cx="924" cy="140" r="5" fill="#f4c18b"/>
+<g fill="#eef6f7" font-size="16" letter-spacing="2"><text x="790" y="61">OPERATE</text><text x="790" y="125">EXPLORE</text><text x="790" y="237">BUILD</text></g>
+<g fill="#72e1ce"><rect x="1108" y="118" width="30" height="4" rx="2"/><rect x="1108" y="128" width="30" height="4" rx="2"/><rect x="1108" y="149" width="30" height="4" rx="2"/><rect x="1108" y="159" width="30" height="4" rx="2"/></g>
+</g></svg>
