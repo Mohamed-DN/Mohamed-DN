@@ -6,62 +6,82 @@
 
 # Building my dream, one system at a time.
 
-**Oracle & PostgreSQL DBA · Infrastructure enthusiast**
+**Mohamed Abou El Seod · Oracle & PostgreSQL Database Engineer · Cloud, Infrastructure & Rust Builder**
 
-I'm Mohamed. Databases are where my professional journey began; curiosity keeps taking me further. I work with Oracle and PostgreSQL, database operations, cloud migrations across AWS and Oracle Cloud Infrastructure, and automation. I care about understanding failures, protecting data and making recovery repeatable.
+I'm Mohamed, an Oracle and PostgreSQL Database Engineer based in Milan, Italy. I work on enterprise database operations, high availability, backup/recovery, and cloud migrations across AWS and Oracle Cloud Infrastructure. Alongside work, I study Cyber Security and AI at the University of Milan (*La Statale*) and build security-focused, self-hosted systems in Rust, Go and Python on a large Proxmox homelab with cloud failover.
 
-Alongside work, I study computer science, with interests in cybersecurity and artificial intelligence. My homelab is where I connect that learning to real systems: networking, virtualization, identity, observability and the small operational details that make a service usable.
+**[The NERO ecosystem](#different-projects-one-vision) · [Rust tools & desktop](#local-first-rust-tools--desktop) · [Database foundations](#the-foundations) · [Homelab & practice](#where-curiosity-becomes-practice)**
 
-My personal projects grow from those questions. How do devices connect privately? How should storage behave when something fails? Could these pieces eventually become an infrastructure platform of my own?
+🌐 [mohamed.darknero.com](https://mohamed.darknero.com) · 📘 [Oracle ZDM Showcase](https://zdm.darknero.com) · 💼 [LinkedIn](https://www.linkedin.com/in/mohamed-abouelseod)
 
-**[Database work](#the-foundations) · [Homelab & experiments](#where-curiosity-becomes-practice) · [The NERO vision](#different-projects-one-vision)**
+---
 
 ## Different projects. One vision.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohamed-DN/Mohamed-DN/main/assets/ecosystem-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mohamed-DN/Mohamed-DN/main/assets/ecosystem-light.svg">
-  <img alt="NERO concept map: NeroNet explores private connectivity; NeroFS builds storage foundations; NeroOS is a long-term platform vision. Dashed connections are future integrations, not delivered features." src="https://raw.githubusercontent.com/Mohamed-DN/Mohamed-DN/main/assets/ecosystem-light.svg" width="100%">
+  <img alt="NERO concept map: NeroNet explores private connectivity; NeroFS builds a Rust storage server; NERO AI is a self-hosted Rust AI OS; NeroOS is a long-term platform vision." src="https://raw.githubusercontent.com/Mohamed-DN/Mohamed-DN/main/assets/ecosystem-light.svg" width="100%">
 </picture>
 
-| Project | The question I'm exploring | Current state |
+| Project | Stack & Focus | Current state |
 | --- | --- | --- |
-| **[NeroNet](https://github.com/Mohamed-DN/neronet-proxy)** | How can devices connect through a private, self-hosted network? | Overlay mesh VPN with Go nodes, a Node.js control plane and a React console. **In development; not production-ready or externally security-audited.** |
-| **[NeroFS](https://github.com/Mohamed-DN/NeroFs)** | How can one storage core serve different devices with clear permissions and durability? | Rust core, journal and metadata foundations. **No working file service or protocol implementation yet.** [Status ledger](https://github.com/Mohamed-DN/NeroFs/blob/main/docs/PROJECT_STATUS.md). |
-| **[NeroOS](https://github.com/Mohamed-DN/NeroOS)** | Could modular, declarative infrastructure bring these ideas together? | **A long-term dream and research vision.** No operating system, installer or runtime exists yet. |
+| **[NERO AI](https://github.com/Mohamed-DN/nero-ai)** | Rust (13 crates, 7 binaries) · PG 19 + `FORCE RLS` · Valkey 9 · OPA v1 · `wasmi 2.0` Wasm sandbox · MCP · Podman | **v1.0.0 released.** Self-hosted personal AI OS for Blackwell RTX 5070 Ti with SSE streaming, 14 real tools, Ghost/Blackbox zero-SQL isolation and live multi-file Rust benchmarks. |
+| **[NeroFS](https://github.com/Mohamed-DN/NeroFs)** | Rust · NFSv3 · crash-tested WAL journal · `redb` · deny-by-default network zones | **Beta (Phase 2 in progress).** Working NFSv3 server for Linux, offline backup/restore, health checks and metrics; experimental SMB bridge, web console, encryption and S3 object mode. [Status ledger](https://github.com/Mohamed-DN/NeroFs/blob/main/docs/PROJECT_STATUS.md). |
+| **[NeroNet](https://github.com/Mohamed-DN/neronet-proxy)** | Go (`wireguard-go` + gVisor netstack) · Node.js control plane · React console · PG & Valkey | **In development (13-node dev fleet).** Overlay mesh VPN with packet-level ACL filtering, epoch PSK rotation, quarantine/revocation and fail-static/fail-closed behavior. Not externally security-audited. |
+| **[NeroOS](https://github.com/Mohamed-DN/NeroOS)** | Modular, declarative Linux infrastructure | **Long-term dream and research vision.** Scope and architecture only; no operating system, installer or runtime exists yet. |
 
-**Your hardware. Your data. Your infrastructure.** That is the direction. Each component should remain useful independently; the connections above describe an intention to design and verify.
+> *Also in the ecosystem: **NeroID** (private repository) — shared identity front-end and identity layer for NeroNet and NeroFS.*
+
+**Your hardware. Your data. Your infrastructure.** Each component is designed to stay useful independently; dashed links describe future integrations to design and verify.
+
+---
+
+## Local-first Rust tools & desktop
+
+Tools built from real operational, engineering and study pain points — all local-first and offline-capable.
+
+| Project | Stack & Focus | Current state |
+| --- | --- | --- |
+| **[NERORUN](https://github.com/Mohamed-DN/nerorun)** | Rust · ed25519 · BLAKE3 · C2SP checkpoints · Tauri 2 · MCP · Turso | **M1 done, M2 in progress.** Local-first workspace for provable runbooks (migrations, cutovers, incident playbooks): hash-chained signed logs, human gates, constrained AI agents via MCP, and post-quantum encrypted offline sync. |
+| **[Nero Hub](https://github.com/Mohamed-DN/nero-hub)** | Rust CLI · MCP server · SQLite · restricted OpenSSH | **v0.3.0 (experimental).** Local-first switchboard to coordinate coding agents across chats and machines via durable mailboxes, task claims and goal verification — without replaying conversations. |
+| **[NeroMath](https://github.com/Mohamed-DN/NeroMath)** | ProseMirror · MathLive · Blood + WebView2 · VS Code extension | **v1.0.0-rc.4.** Visual A4 math notebook with 222 symbols, annotations, tables and function graphs. Four offline editions: Portable HTML, Windows standalone, Notepad++ plugin and VS Code extension. |
+
+---
 
 ## The foundations
 
-Availability, diagnostics, backup, recovery and controlled change are the foundation I bring from database work.
+Availability, diagnostics, backup, recovery and controlled change are the foundation I bring from enterprise database work.
 
 | Project | What to explore |
 | --- | --- |
-| **[Oracle DBA Lab](https://github.com/Mohamed-DN/dba_oracle_lab)** | RAC, Data Guard, RMAN recovery scenarios, operational runbooks and Ansible automation. Results apply to the documented lab. |
-| **[PG-DN scripts](https://github.com/Mohamed-DN/PG-DN_scripts)** | Curated PostgreSQL diagnostics and procedures, with version and privilege guidance, a guarded runner and separate upstream references. |
-| **[Oracle Data Pump Pipeline](https://github.com/Mohamed-DN/repjenk)** | Jenkins and Groovy workflows for Oracle export, import and refresh on OCI. A personal automation project in development. |
-| **[DB-AI](https://github.com/Mohamed-DN/DB-AI)** | Database inventory and AI-assisted DBA workflows: collectors, orchestration, MongoDB and a dashboard. In development; autonomous production operation is a goal, not an established capability. |
+| **[Oracle ZDM Migration Showcase](https://zdm.darknero.com)** | Interactive step-by-step Zero Downtime Migration showcase documenting the full flow across 10 steps and 39 phases. |
+| **[Oracle DBA Lab](https://github.com/Mohamed-DN/dba_oracle_lab)** | Practical Oracle lab and runbooks covering RAC, ASM, Data Guard, GoldenGate, ZDM, RMAN recovery scenarios and Ansible automation. |
+| **[PG-DN scripts](https://github.com/Mohamed-DN/PG-DN_scripts)** | 100+ curated PostgreSQL diagnostic SQL scripts and operational runbooks with version/privilege guidance and a guarded runner. |
+| **[DB-AI](https://github.com/Mohamed-DN/DB-AI)** | AI-assisted CMDB and DBA workflow prototype (Python collectors, FastAPI, MongoDB, Redis, diagnostic agents and dashboard). In development. |
+| **[Oracle Data Pump Pipeline](https://github.com/Mohamed-DN/repjenk)** | Jenkins and Groovy workflows for Oracle Data Pump export, import and environment refresh on OCI. In development. |
+
+---
 
 ## Where curiosity becomes practice
 
-**[Sovereign Homelab](https://github.com/Mohamed-DN/Sovereign-Homelab)** is the bridge between my day job and my personal engineering projects: a Proxmox environment documented through runbooks for private access, identity, observability and recovery. It records a specific personal environment, with its own limits and open operational work.
+**[Sovereign Homelab](https://github.com/Mohamed-DN/Sovereign-Homelab)** (Version 2 in development) is the bridge between my day job and my personal engineering projects: a self-hosted Proxmox platform of 40+ VMs and 8 LXC containers (~28 always-on services), plus an Oracle Cloud second node with automatic NeroNet failover, observability and documented restore procedures — running NeroNet, NeroFS and NeroID underneath.
 
 **[M-DNVault](https://github.com/Mohamed-DN/Password-manager)** explores database asset and credential management using TypeScript/Hono, React and PostgreSQL. It is **co-developed with a colleague**; my contribution includes architecture and product direction, and development credit is shared.
 
 <details>
 <summary><strong>More experiments and learning paths</strong></summary>
 
-- **[Sovereign Guacamole RDP](https://github.com/Mohamed-DN/sovereign-guacamole-rdp)** — deployment automation and guides for browser-based Windows RDP access in a homelab; target-host assumptions need review.
-- **[SkillForge](https://github.com/Mohamed-DN/skillforge)** — a learning project about data-intensive architecture and AI-assisted career learning. Schemas, infrastructure scaffolding and service skeletons exist; the platform is not implemented end to end.
-- **[DBAdmin](https://github.com/Mohamed-DN/DBAdmin)** — reference material I learn from, forked from **[icyb3r-code/DBAdmin](https://github.com/icyb3r-code/DBAdmin)**. Upstream authorship remains with its original contributors.
+- **[Sovereign Guacamole RDP](https://github.com/Mohamed-DN/sovereign-guacamole-rdp)** — deployment automation and guides for browser-based Windows RDP access in a homelab (Docker + PostgreSQL).
+- **[SkillForge](https://github.com/Mohamed-DN/skillforge)** — a learning project exploring data-intensive, event-driven architecture (PostgreSQL schemas, Kubernetes scaffolding, service skeletons).
+- **[DBAdmin](https://github.com/Mohamed-DN/DBAdmin)** — administration notes for Oracle, PostgreSQL, SQL Server, MongoDB and Redis/KeyDB, forked from **[icyb3r-code/DBAdmin](https://github.com/icyb3r-code/DBAdmin)** (upstream authorship preserved).
 
 </details>
+
+---
 
 ## How I build
 
 Start with a concrete problem. Make the result inspectable. Treat permissions, failure behavior and recovery as part of the design. Keep working code, experiments and future ambitions clearly separated, and acknowledge the people and upstream projects behind the work.
-
-If you're exploring my work, start with **Oracle and PostgreSQL** for my DBA foundations, **Sovereign Homelab** for infrastructure operations, and **NeroNet → NeroFS → NeroOS** for the direction I want to grow.
 
 *One dream. Many projects. A lifetime of learning.*
