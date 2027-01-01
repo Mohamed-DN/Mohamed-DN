@@ -12,7 +12,7 @@ I'm Mohamed, an Oracle and PostgreSQL Database Engineer based in Milan, Italy. I
 
 **[The NERO ecosystem](#different-projects-one-vision) · [Rust tools & desktop](#local-first-rust-tools--desktop) · [Database foundations](#the-foundations) · [Homelab & practice](#where-curiosity-becomes-practice)**
 
-🌐 [mohamed.darknero.com](https://mohamed.darknero.com) · 📘 [Oracle ZDM Showcase](https://zdm.darknero.com) · 💼 [LinkedIn](https://www.linkedin.com/in/mohamed-abouelseod)
+**Links:** [mohamed.darknero.com](https://mohamed.darknero.com) · [Oracle ZDM Showcase](https://zdm.darknero.com) · [LinkedIn](https://www.linkedin.com/in/mohamed-abouelseod)
 
 ---
 
